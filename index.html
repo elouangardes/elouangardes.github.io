@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elouan Gardès</title>
+  <meta name="google-site-verification" content="uIRYCFaH9J5cz_hhHvlLMK7syMumTRWRBQ3EBAi61ws">
+  <link rel="canonical" href="https://elouangardes.github.io/">
+  <meta name="description" content="Elouan Gardès, PhD student at Meta FAIR and ENPC (IP Paris), working on self-supervised representation learning, mostly in vision, for science and beyond.">
+  <meta property="og:title" content="Elouan Gardès">
+  <meta property="og:description" content="PhD student at Meta FAIR (DINO team) and ENPC / IP Paris. Self-supervised representation learning, mostly in vision, for science and beyond.">
+  <meta property="og:image" content="https://elouangardes.github.io/assets/img/fino.jpg">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<main>
+
+  <header class="intro">
+    <img class="portrait" src="assets/img/profile.jpg" alt="Elouan Gardès">
+    <div>
+      <h1>Elouan Gardès</h1>
+      <p class="role">PhD student at <a href="https://ai.meta.com/research/" target="_blank" rel="noopener">Meta FAIR</a> (DINO team)
+        and <a href="https://imagine-lab.enpc.fr/" target="_blank" rel="noopener">ENPC</a>, Institut Polytechnique de Paris</p>
+      <nav class="links">
+        <a id="email" href="#" data-u="sedrag.nauole" data-d="moc.liamg">elouan.gardes&#8202;[at]&#8202;gmail&#8202;[dot]&#8202;com</a>
+        <a href="assets/cv.pdf" target="_blank" rel="noopener">CV</a>
+        <a href="https://scholar.google.com/citations?hl=en&amp;user=tJD-JnkAAAAJ" target="_blank" rel="noopener">Scholar</a>
+        <a href="https://x.com/elouangardes" target="_blank" rel="noopener">X</a>
+        <a href="https://www.linkedin.com/in/elouan-gardes/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.alphaxiv.org/@elouan-gardes" target="_blank" rel="noopener">alphaXiv</a>
+      </nav>
+    </div>
+  </header>
+
+  <section>
+    <p>
+      I'm a second-year PhD student working on self-supervised representation learning, mostly in
+      vision. I'm part of the DINO team at Meta FAIR in Paris and of the IMAGINE lab at
+      École des Ponts, advised by
+      <a href="https://loiclandrieu.com/" target="_blank" rel="noopener">Loïc Landrieu</a>,
+      <a href="https://www.linkedin.com/in/piotr-bojanowski-9a94402a/" target="_blank" rel="noopener">Piotr Bojanowski</a> and
+      <a href="https://www.linkedin.com/in/camille-couprie-64667432/" target="_blank" rel="noopener">Camille Couprie</a>.
+      Before that, I did the MVA master at ENS Paris-Saclay, a master's in computer science at
+      ETH Zürich, and my engineering degree at Télécom Paris.
+    </p>
+  </section>
+
+  <section id="news">
+    <h2>News</h2>
+    <ul class="news">
+      <li><time>Dec 2026</time><span>Presented <a href="https://neurips.cc/virtual/2026/loc/paris/poster/150794" target="_blank" rel="noopener">FINO at NeurIPS 2026</a> in Paris.</span></li>
+      <li><time>Oct 2026</time><span>New preprint: <a href="#thickets">Rethinking Neural Thickets Without Weight Perturbations</a>.</span></li>
+      <li><time>Sep 2026</time><span><a href="#fino">FINO</a> was accepted at NeurIPS 2026. The code is in the <a href="https://github.com/facebookresearch/dinov3/tree/FINO" target="_blank" rel="noopener">DINOv3 repo</a>.</span></li>
+      <li><time>Dec 2025</time><span><a href="#celldino">Cell-DINO</a> is out in PLoS Computational Biology.</span></li>
+      <li><time>Nov 2025</time><span>Started my PhD.</span></li>
+    </ul>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <article class="pub" id="fino">
+      <img src="assets/img/fino.jpg" alt="Microscopy, satellite, camera-trap and X-ray images">
+      <div>
+        <h3><a href="https://arxiv.org/abs/2606.05107" target="_blank" rel="noopener">Who Needs Labels? Adapting Vision Foundation Models With the Metadata You Already Have</a></h3>
+        <p class="authors"><b>Elouan Gardès</b>, Seung Eun Yi, Kartik Ahuja, Théo Moutakanni, Huy V. Vo, Piotr Bojanowski, Wolfgang M. Pernice, Loïc Landrieu, Camille Couprie</p>
+        <p class="venue">NeurIPS 2026</p>
+        <p class="tldr">Scientific datasets come with plenty of metadata: plate, antibody, sensor, date. We use it instead of labels to adapt DINOv3 to a new domain, keeping the factors that matter and removing the ones that don't. Tested on microscopy, satellite images, camera traps and chest X-rays (MIMIC-CXR).</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2606.05107" target="_blank" rel="noopener">paper</a><a href="https://github.com/facebookresearch/dinov3/tree/FINO" target="_blank" rel="noopener">code</a><a href="https://neurips.cc/virtual/2026/loc/paris/poster/150794" target="_blank" rel="noopener">poster</a><button class="bib-toggle">bibtex</button></p>
+        <div class="bib"><button class="bib-copy">copy</button><pre>@inproceedings{gardes2026fino,
+  title     = {Who Needs Labels? Adapting Vision Foundation Models With the Metadata You Already Have},
+  author    = {Gard{\`e}s, Elouan and Yi, Seung Eun and Ahuja, Kartik and Moutakanni, Th{\'e}o and Vo, Huy V. and Bojanowski, Piotr and Pernice, Wolfgang M. and Landrieu, Lo{\"i}c and Couprie, Camille},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2026}
+}</pre></div>
+      </div>
+    </article>
+
+    <article class="pub" id="thickets">
+      <img src="assets/img/thickets.jpg" alt="Full-weight versus logit perturb-select-vote">
+      <div>
+        <h3><a href="https://arxiv.org/abs/2610.40649" target="_blank" rel="noopener">Rethinking Neural Thickets Without Weight Perturbations</a></h3>
+        <p class="authors">Nicolas Dufour, <b>Elouan Gardès</b>, Amil Dravid, Patrick Pérez, Loïc Landrieu</p>
+        <p class="venue">Preprint 2026</p>
+        <p class="tldr">Randomly perturbing a pretrained model's weights, keeping the best copies and letting them vote can improve accuracy a lot. It turns out you don't need to touch the weights: adding random biases to the logits of a frozen model works just as well, in language and in vision.</p>
+        <p class="pub-links"><a href="https://arxiv.org/abs/2610.40649" target="_blank" rel="noopener">paper</a><a href="https://kyutai.org/logit-psv" target="_blank" rel="noopener">project</a><button class="bib-toggle">bibtex</button></p>
+        <div class="bib"><button class="bib-copy">copy</button><pre>@article{dufour2026thickets,
+  title   = {Rethinking Neural Thickets Without Weight Perturbations},
+  author  = {Dufour, Nicolas and Gard{\`e}s, Elouan and Dravid, Amil and P{\'e}rez, Patrick and Landrieu, Lo{\"i}c},
+  journal = {arXiv preprint arXiv:2610.40649},
+  year    = {2026}
+}</pre></div>
+      </div>
+    </article>
+
+    <article class="pub" id="celldino">
+      <img src="assets/img/celldino.jpg" alt="UMAPs of Cell-DINO embeddings">
+      <div>
+        <h3><a href="https://doi.org/10.1371/journal.pcbi.1013828" target="_blank" rel="noopener">Cell-DINO: Self-Supervised Image-Based Embeddings for Cell Fluorescent Microscopy</a></h3>
+        <p class="authors">Théo Moutakanni, Camille Couprie, Seungeun Yi, Michael Doron, Zitong S. Chen, Nikita Moshkov, <b>Elouan Gardès</b>, Mathilde Caron, Hugo Touvron, Armand Joulin, Piotr Bojanowski, Wolfgang M. Pernice, Juan C. Caicedo</p>
+        <p class="venue">PLoS Computational Biology 2025</p>
+        <p class="tldr">DINOv2 trained on cell images without any annotations learns good representations of cell morphology, and does better than supervised models when only a few labels are available.</p>
+        <p class="pub-links"><a href="https://doi.org/10.1371/journal.pcbi.1013828" target="_blank" rel="noopener">paper</a><button class="bib-toggle">bibtex</button></p>
+        <div class="bib"><button class="bib-copy">copy</button><pre>@article{moutakanni2025celldino,
+  title   = {Cell-DINO: Self-supervised image-based embeddings for cell fluorescent microscopy},
+  author  = {Moutakanni, Th{\'e}o and Couprie, Camille and Yi, Seungeun and Doron, Michael and Chen, Zitong S. and Moshkov, Nikita and Gard{\`e}s, Elouan and Caron, Mathilde and Touvron, Hugo and Joulin, Armand and Bojanowski, Piotr and Pernice, Wolfgang M. and Caicedo, Juan C.},
+  journal = {PLoS Computational Biology},
+  volume  = {21},
+  number  = {12},
+  pages   = {e1013828},
+  year    = {2025}
+}</pre></div>
+      </div>
+    </article>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <p>
+      I believe perception has a huge role to play in science and beyond. So much of what we measure about
+      the world comes in as images and sensor data: cells under a microscope, the planet seen from
+      orbit, a patient's scan, the street in front of a self-driving car. Better models of
+      these signals mean better tools for biologists, Earth scientists, doctors and engineers.
+    </p>
+    <p>
+      What I take from the last decade of deep learning is that the biggest jumps came from general
+      methods that learn from raw data and scale with compute. Hand-crafted features gave way to
+      convnets, then to transformers and self-supervised pretraining, and each time the general
+      approach ended up carrying over to specialized domains too.
+    </p>
+    <p>
+      I like to think of research as a road trip. At any point you can leave the motorway and take
+      the most direct road to where you want to go, a method built for one specific domain.
+      Sometimes that's the right call, and some places can only be reached that way. Or you can
+      stay on the motorway as long as it heads your way and keep improving the general model.
+      I try to stay on it as long as I can, and take the exit when the problem really calls for it.
+      In the medium term, I think it's also the fastest way to concrete results, because progress
+      on the shared road reaches every destination at once.
+    </p>
+
+    <figure class="route">
+      <svg viewBox="0 20 640 188" role="img" aria-label="A motorway labelled general visual representation learning runs left to right. Cell biology, self-driving, Earth observation and medical imaging lie beside it. Dotted direct roads that leave the motorway early are long; staying on, each place is reached by a short perpendicular exit.">
+        <g class="direct"><line x1="120" y1="107" x2="245.1" y2="84.9"/><line x1="20" y1="107" x2="415.1" y2="40.8"/><line x1="150" y1="125" x2="275.1" y2="149.1"/><line x1="50" y1="125" x2="443.1" y2="191.2"/></g>
+        <g class="exit"><line x1="250" y1="107" x2="250" y2="88"/><line x1="420" y1="107" x2="420" y2="44"/><line x1="280" y1="125" x2="280" y2="146"/><line x1="448" y1="125" x2="448" y2="188"/></g>
+        <path class="mway" d="M0 107 H590 V99 L618 116 L590 133 V125 H0"/>
+        <path class="mway mway-m" d="M0 102 H586 V90 L624 116 L586 142 V130 H0"/>
+        <text class="road-label" x="14" y="120">general visual representation learning</text>
+        <g class="dest"><circle cx="250" cy="84" r="4"/><text x="262" y="88">cell biology</text></g>
+        <g class="dest"><circle cx="420" cy="40" r="4"/><text x="432" y="44">Earth observation</text></g>
+        <g class="dest"><circle cx="280" cy="150" r="4"/><text x="292" y="154">self-driving</text></g>
+        <g class="dest"><circle cx="448" cy="192" r="4"/><text x="460" y="196">medical imaging</text></g>
+      </svg>
+    </figure>
+
+    <p>
+      So far, that has meant seeing how far a general model like DINOv3 can be adapted to a new
+      domain without labels (FINO), what a frozen model's predictions already contain (Neural
+      Thickets), and self-supervised learning for cell microscopy (Cell-DINO). Day to day, I work
+      with DINOv3-scale models at FAIR. I'm also particularly drawn to distillation,
+      <a href="https://arxiv.org/abs/2312.06709" target="_blank" rel="noopener">RADIO</a>-style.
+    </p>
+  </section>
+
+  <section id="background">
+    <h2>Background</h2>
+    <ul class="timeline">
+      <li><time>2025 –</time><span><b>PhD</b>, Meta FAIR and ENPC, IP Paris.</span></li>
+      <li><time>2025</time><span><b>Research intern</b>, Meta FAIR Paris, DINO team (Apr – Sep).</span></li>
+      <li><time>2024 – 25</time><span><b>MSc MVA</b> (Mathematics, Vision, Learning), ENS Paris-Saclay.</span></li>
+      <li><time>2023 – 24</time><span><b>MSc Computer Science</b>, ETH Zürich.</span></li>
+      <li><time>2021 – 25</time><span><b>MEng</b>, Télécom Paris, IP Paris.</span></li>
+    </ul>
+  </section>
+
+  <footer>
+    <span>Paris</span>
+    <span>Updated December 2026</span>
+  </footer>
+</main>
+
+<script>
+  const e = document.getElementById('email');
+  const rev = s => s.split('').reverse().join('');
+  e.addEventListener('click', ev => {
+    ev.preventDefault();
+    location.href = 'mailto:' + rev(e.dataset.u) + '@' + rev(e.dataset.d);
+  });
+  document.querySelectorAll('.bib-toggle').forEach(b =>
+    b.addEventListener('click', () => b.closest('.pub').classList.toggle('show-bib')));
+  document.querySelectorAll('.bib-copy').forEach(b =>
+    b.addEventListener('click', () => {
+      navigator.clipboard.writeText(b.nextElementSibling.textContent).then(() => {
+        b.textContent = 'copied';
+        setTimeout(() => { b.textContent = 'copy'; }, 1500);
+      });
+    }));
+</script>
+</body>
+</html>
